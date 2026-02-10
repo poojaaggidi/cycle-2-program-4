@@ -1,0 +1,45 @@
+* {
+    margin: 0; /* Changed from 1 to 0 for a proper reset */
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header, footer {
+    text-align: center;
+    background-color: lightcoral;
+    color: #fff;
+    padding: 15px;
+}
+
+main {
+    padding: 20px;
+    background-color: lightblue;
+    min-height: 80vh;
+    display: block; /* Flex-around was making the table look thin */
+}
+
+#loading {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px;
+    display: none; /* Hidden by default, JS will show it */
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #f2f2f2;
+    color: black;
+}
